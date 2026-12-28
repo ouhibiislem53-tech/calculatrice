@@ -25,3 +25,7 @@ gcc main.c operations.c -o calculatrice
 - Langage C
 - Git
 - GitHub
+- ## Membres du groupe
+- Ouhibi Islem (isi A2)
+- Shili Mariem (isi B2)
+- Abidi Hajer (isi A3)
