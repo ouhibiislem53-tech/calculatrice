@@ -22,32 +22,41 @@ int main()
         printf("Donner le deuxieme nombre : ");
         scanf("%f", &b);
 
-        switch(choix)
-         {
-             case 1:
-               resultat = addition(a, b);
-               break;
-            case 2:
-               resultat = soustraction(a, b);
-                break;
-
-            case 3:
-                resultat = multiplication(a, b);
-                break;
-
-            case 4:
-             if(b != 0)
-                resultat = division(a, b);
-            else
-            {
-                printf("Erreur : division par zero!\n");
-                return 0;
-            }
-            break;
-
-        default:
-            printf("Choix invalide!\n");
+switch (choix)
+{
+    case 1:
+        resultat = addition(a, b);
+        break;
+    case 2:
+        resultat = soustraction(a, b);
+        break;
+    case 3:
+        resultat = multiplication(a, b);
+        break;
+    case 4:
+        if (b != 0)
+        {
+            resultat = division(a, b);
+        }
+        else
+        {
+            printf("Erreur : division par zero!\n");
             return 0;
+        }
+        break;
+   case 5:
+        if (b == 0)
+        {
+            resultat = 1;
+        }
+        else
+        {
+            resultat = puissance(a, (int)b);
+        }
+        break;
+    default:
+        printf("Choix invalide!\n");
+        return 0;
     }
 
     printf("Resultat = %.2f\n", resultat);
