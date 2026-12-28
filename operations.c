@@ -23,7 +23,7 @@ float puissance(float a, int b){
    
 
     float res = 1;
-    for (int i = 0; i < n; i++)
+    for (int i = 0; i < b; i++)
     {
         res = res * a;
     }

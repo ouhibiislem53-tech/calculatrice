@@ -12,6 +12,7 @@ int main()
         printf("2. Soustraction\n");
         printf("3. Multiplication\n");
         printf("4. Division\n");
+        printf("5. Puissance\n");
 
         printf("Votre choix : ");
         scanf("%d", &choix);
