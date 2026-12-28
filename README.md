@@ -8,6 +8,7 @@ Ce projet consiste à développer une calculatrice simple en langage C.
 - Soustraction
 - Multiplication
 - Division
+-puissance 
 
 ## Structure du projet
 - main.c : programme principal
